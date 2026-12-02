@@ -12,7 +12,7 @@
 ---
 
 ### `Tech Stack`
-<img src="https://img.shields.io/badge/C%23-0E7490?style=for-the-badge" /> <img src="https://img.shields.io/badge/.NET_9-38BDF8?style=for-the-badge&logo=dotnet&logoColor=white" /> <img src="https://img.shields.io/badge/x64_Assembly-0284C7?style=for-the-badge" /> <img src="https://img.shields.io/badge/PE_Internals-67E8F9?style=for-the-badge" /> <img src="https://img.shields.io/badge/Avalonia_WPF-0369A1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/C%23-2E5E68?style=for-the-badge" /> <img src="https://img.shields.io/badge/.NET_9-2E5E68?style=for-the-badge&logo=dotnet&logoColor=white" /> <img src="https://img.shields.io/badge/x64_Assembly-2E5E68?style=for-the-badge" /> <img src="https://img.shields.io/badge/PE_Internals-2E5E68?style=for-the-badge" /> <img src="https://img.shields.io/badge/Avalonia_WPF-2E5E68?style=for-the-badge" />
   
 ---
 
