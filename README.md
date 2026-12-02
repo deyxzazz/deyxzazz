@@ -1,4 +1,4 @@
- <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=76B9C4vCenter=true&width=550&lines=HI%2C+I'M+DEYXZAZZ;C%23+%26+.NET+9+DEVELOPER;UNITY+REVERSE+ENGINEER&v=3" />
+ <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=76B9C4&vCenter=true&width=550&lines=HI%2C+I'M+DEYXZAZZ;C%23+%26+.NET+9+DEVELOPER;UNITY+REVERSE+ENGINEER&v=3" />
 
 
 
